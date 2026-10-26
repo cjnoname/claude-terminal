@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.0.3
+- Editor title button now uses the colored logo instead of a dark monochrome icon.
+
 ## 2.0.2
 - Removed "Unofficial" wording from the listing.
 
